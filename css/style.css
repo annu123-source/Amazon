@@ -1,0 +1,445 @@
+body {
+    overflow-x: hidden;
+    font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+.nav-color {
+    background-color: #131921;
+}
+
+.logo_img {
+    height: 40px;
+    width: 95px;
+    /* margin-left: 6px; */
+}
+
+.Amazon {
+    font-size: 20px;
+}
+
+/* .logo_img:hover{
+    border: 1px solid white;
+    
+} */
+.medium_size {
+    font-size: 14px;
+    font-weight: 500;
+
+}
+
+.mub_text {
+    font-size: 12px;
+    /* font-weight: bold; */
+    /* margin-top: 5px; */
+}
+
+.deliver:hover {
+    outline: 1px solid #fff;
+    outline-offset: 2px;
+}
+
+.delivery {
+    margin-left: -5px;
+}
+
+.delivery:hover {
+    outline: 1px solid #fff;
+    outline-offset: 2px;
+}
+
+.location {
+    margin-left: -5px;
+}
+
+.mumbai {
+    color: rgb(247, 244, 244);
+}
+
+.mum {
+    font-size: 12px;
+    color: gray;
+}
+
+.ch {
+    font-size: 6px;
+}
+
+.box {
+    height: 70px;
+    width: 60px;
+    border: 1px solid;
+    margin-top: 8px;
+    margin-left: 5px;
+    border-radius: 9px;
+}
+
+.mum1 {
+    font-size: 14px;
+    color: rgb(11, 88, 220);
+}
+
+.search_dropdown:hover {
+    background-color: rgb(158, 149, 149);
+    color: rgb(65, 63, 63);
+}
+
+.search_box {
+    border-radius: 0px 5px 5px 0px;
+    background-color: #F3A847;
+    border: 1px solid #F3A847;
+}
+
+.search_box:hover {
+    background-color: rgb(210, 152, 45);
+}
+
+.flag {
+    margin-top: 25px;
+    margin-left: -23px;
+}
+
+.en {
+
+    position: relative;
+    top: 14px;
+}
+
+.cart {
+    font-size: 17px;
+    font-weight: 700;
+    color: white;
+}
+
+.cart_logo {
+    font-size: 30px;
+    margin-top: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: white;
+    margin-left: -10px;
+}
+
+/* .india:hover{
+    border: 1px solid white;
+} */
+.car:hover {
+    outline: 1px solid #fff;
+    outline-offset: 2px;
+}
+
+.dollar-form {
+    width: 100px;
+}
+
+.dropdown:hover {
+    color: rgb(52, 50, 50);
+}
+
+.sec_nav_color {
+    background: #232F3E;
+}
+
+.middle_nav {
+    padding-left: 90px;
+    padding-right: 90px;
+
+}
+
+/* nakli nav*/
+.nav-link {
+    position: relative;
+    display: inline-block;
+    padding: 5px 10px;
+    color: white !important;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border: 1px solid transparent;
+    transition: 0.2s;
+    border-radius: 2px;
+}
+
+.nav-link:hover::after {
+    border-color: white;
+}
+
+
+
+.india:hover {
+    outline: 1px solid #fff;
+    outline-offset: 2px;
+}
+
+
+
+
+
+/* .nav-link{
+    color: white !important;
+}
+.nav-link {
+  vertical-align: middle;
+  border: 2px solid transparent; 
+  transition: 0.3s;
+  padding: 5px 10px;
+}
+
+.nav-item:hover{
+    border: 1px solid white;
+    box-sizing: border-box;
+} */
+.af:hover {
+    border-bottom: 2px solid blue;
+    color: rgb(60, 19, 183) !important;
+}
+
+.mum2 {
+    list-style-type: none;
+    margin-left: -28px;
+}
+
+.subnav2-li {
+    display: inline;
+}
+
+.subnav2-li a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.subnav2-li a:hover {
+    border-bottom: 1px solid;
+    font-size: 12px;
+}
+
+.subnav-ul {
+    list-style-type: none;
+    margin-bottom: 0px;
+}
+
+.subnav-li {
+
+    text-align: center;
+
+
+}
+
+.subnav-li a {
+    text-decoration: none;
+    padding: 0px;
+    font-weight: 500;
+
+}
+
+.subnav-li a:hover {
+    border-bottom: 2px solid rgb(30, 81, 142);
+    font-size: 12px;
+}
+
+.sweater_img {
+    background-color: #F7F7F7;
+}
+
+.bold-color {
+    color: rgb(35, 81, 167);
+}
+
+.bold:hover {
+    color: gray;
+    border-bottom: 1px solid;
+}
+
+.add_btn {
+    border-radius: 15px 15px 15px 15px;
+    background-color: #FFD814;
+}
+
+.buy_btn {
+    border-radius: 15px 15px 15px 15px;
+    background-color: #FFA41C;
+}
+
+.quantity {
+    border-radius: 10px 10px 10px 10px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.add_to {
+    padding-left: 10px;
+    padding-right: 130px;
+}
+
+.hour {
+    color: rgb(28, 206, 146);
+}
+
+.star {
+    color: #FF6200;
+}
+
+.four {
+    border: 1px solid gray;
+    border-radius: 10px 10px 10px 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 1px;
+    padding-right: 1px;
+}
+
+.one:hover {
+    border-bottom: 2px solid;
+    color: gray;
+}
+
+.best_btn {
+    background-color: #FF6200;
+    font-size: 13px;
+    font-weight: bold;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.best_btn:hover {
+    background-color: #FF6200;
+}
+
+.wchampion {
+    font-size: 12px;
+    padding-top: 2px;
+}
+
+.fifty {
+    font-size: 26px;
+    color: red;
+}
+
+.six {
+    font-size: 30px;
+}
+
+.cashback {
+    line-height: 1.2;
+    color: black;
+}
+
+.card-link {
+    margin-top: 8px;
+}
+
+.subnav-li {
+    font-size: 10px;
+}
+
+.jacket {
+    border-bottom: 1px solid gray;
+    border-top: 1px solid gray;
+    cursor: pointer;
+}
+.shop {
+    font-size: 12px;
+    color: darkgreen;
+}
+.shop:hover {
+    border-bottom: 1px solid;
+    color: darkgreen;
+}
+.ho {
+    color: rgb(41, 155, 155);
+}
+.green {
+    color: green;
+}
+
+/* .fashion-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      border-bottom: 1px solid #ddd;
+    }
+    .fashion-section h5 {
+      font-weight: 600;
+      color: #000;
+    }
+    .fashion-images img {
+      height: 80px;
+      margin: 0 5px;
+      border-radius: 8px;
+    }
+    .sponsor-text {
+      font-size: 0.9rem;
+      color: gray;
+      text-align: right;
+    } */
+.offcanvas-start {
+    width: 300px;
+    background-color: #fff;
+}
+
+.offcanvas-header {
+    background-color: #232f3e;
+    color: white;
+    padding: 15px;
+}
+
+.menu-section {
+    border-bottom: 1px solid #e5e5e5;
+    padding: 10px 0;
+}
+
+.menu-section h6 {
+    font-weight: 700;
+    font-size: 14px;
+    color: #111;
+    padding-left: 15px;
+}
+
+.menu-item {
+    padding: 5px 20px;
+    color: #111;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+}
+
+.menu-item:hover {
+    background-color: #f3f3f3;
+}
+
+.menu-item i {
+    font-size: 12px;
+}
+
+.offcanvas-body {
+    padding: 0;
+    overflow-y: auto;
+}
+
+/* all */
+/* .nav-all-btn {
+      background-color: transparent;
+      border: none;
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .nav-all-btn:hover {
+      color: #ddd;
+    }
+    .navbar {
+      background-color: #232f3e; /* Amazon dark blue

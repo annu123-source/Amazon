@@ -1,0 +1,17 @@
+.box{
+    height:500px;
+    width:900px;
+    background-color: red;
+}
+@media(max-width:768px){
+    .box{
+        height: 200px;
+        width: 200px;
+        background-color: blue;
+    }
+}
+ .list{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+ }
